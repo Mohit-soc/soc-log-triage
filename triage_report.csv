@@ -1,0 +1,3 @@
+Timestamp,Source_IP,Failed_Attempts,Severity,Targeted_Users
+2026-11-27 12:38:35,185.220.101.4,4,HIGH,"admin, root, test"
+2026-11-27 12:38:35,45.33.32.156,1,LOW,dev
